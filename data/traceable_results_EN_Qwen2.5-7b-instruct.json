@@ -1,0 +1,139 @@
+{
+  "medicine": "Gabapentin",
+  "drug_info": {
+    "Drug Name": "Gabapentin",
+    "Drug Type": "Gabapentinoid",
+    "Insurance System": "US (CVS Caremark)",
+    "Specific Restriction Conditions": "Patient must have ONE of the following:\n1. Neuropathic pain\n2. Post-herpetic neuralgia (PHN)\n3. Restless legs syndrome (RLS",
+    "Source URL": "https://info.caremark.com/content/dam/enterprise/caremark/microsites/dig/pdfs/pa-fep/fep-criteria/FEP_Criteria_Gabapentin.pdf",
+    "Restriction logic": "Neuropathic pain ∨\nPost-herpetic neuralgia ∨\nRestless legs syndrome ",
+    "Unnamed: 6": ""
+  },
+  "restrictions": {
+    "Neuropathic pain": {
+      "restriction": "Neuropathic pain",
+      "restriction_info": {
+        "criteria": "1. Explicit Diagnosis: The medical records explicitly document diagnoses such as \"Neuropathic pain,\" \"Neuralgia,\" \"Postherpetic neuralgia (PHN),\" \"Diabetic peripheral neuropathy (with pain),\" \"Trigeminal neuralgia,\" or \"Sciatica.\"\n2. Typical Symptoms: The records describe characteristic neuropathic pain symptoms, including burning, stabbing (pricking), electric shock-like pain, numbness with pain, hyperalgesia, or allodynia.\n3. Underlying Nerve Damage/Lesion: The medical history indicates a clear foundation of nerve injury or disease, such as diabetic peripheral neuropathy, postherpetic neuralgia, post-stroke pain, spinal cord injury, or peripheral nerve injury.\n4. Clinical Examination Findings: Pain specialist or neurological examinations support the determination of neuropathic pain, such as allodynia (pain due to a stimulus that does not normally provoke pain), hyperalgesia (increased response to a stimulus that is normally painful), or hypesthesia (diminished capacity for physical sensation).\n\nDecision Rule: A patient is considered to have Neuropathic Pain (NP) if they meet any of the above criteria.",
+        "keywords": [
+          "neuropathic pain",
+          "neuralgia",
+          "postherpetic",
+          "sciatica",
+          "burning",
+          "stabbing",
+          "electric shock",
+          "allodynia",
+          "hyperalgesia",
+          "diabetic neuropathy",
+          "radiculopathy",
+          "numbness",
+          "paresthesia",
+          "nerve injury",
+          "hypoesthesia"
+        ],
+        "restriction_name": "Neuropathic pain"
+      },
+      "evidence": {
+        "segment 1": "History of Present Illness:This is a ___ y/o female with PMHx significant for CAD, HTN, HLD, T2DM, CKD stage IV, PVD (s/p in ___, left superficial femoral artery), presents with lower Left leg numbness and pain since yesterday evening.",
+        "segment 2": "The numbness started last night in bed.",
+        "segment 3": "Today the pain and numbness is improved;",
+        "segment 4": "residual numbness in her lateral calf.",
+        "segment 5": "[negative clinical findings] No numbness elsewhere.",
+        "segment 6": "Brief Hospital Course:Outpatient Providers: ___ with PMHx significant for CAD, HTN, HLD, T2DM, CKD stage IV, PVD (s/p in ___, left superficial femoral artery), presents with lower left leg numbness and pain, found to have bilateral unprovoked DVT.",
+        "segment 7": "___ y/o female with PMHx significant for CAD, HTN, HLD, T2DM, CKD stage IV, PVD (s/p in ___, left superficial femoral artery), presented with lower Left leg numbness and pain since yesterday evening, with ultrasound bilateral lower extremities showing bilateral posterior tibial veins DVT's.",
+        "segment 8": "neuropathic pain:Gabapentin 100 mg PO QHS",
+        "segment 9": "Diagnosis: Acute venous embolism and thrombosis of deep vessels of distal lower extremity; Unspecified gastritis and gastroduodenitis, with hemorrhage; Chronic kidney disease, Stage IV (severe); Diabetes with renal manifestations, type II or unspecified type, not stated as uncontrolled; Acute kidney failure, unspecified; Polyneuropathy in diabetes; Chronic diastolic heart failure; Congestive heart failure, unspecified; Other secondary thrombocytopenia; Acute posthemorrhagic anemia; Duodenitis, with hemorrhage; Other vascular complications of medical care, not elsewhere classified; Personal history of tobacco use; Other and unspecified hyperlipidemia; Long-term (current) use of anticoagulants; Coronary atherosclerosis of native coronary artery; Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage I through stage IV, or unspecified; Long-term (current) use of antiplatelet/antithrombotic; Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits; Old myocardial infarction; Percutaneous transluminal coronary angioplasty status; Esophageal reflux; Anemia in chronic kidney disease; Long-term (current) use of insulin; Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled; Nephritis and nephropathy, not specified as acute or chronic, in diseases classified elsewhere; Atherosclerosis of native arteries of the extremities with intermittent claudication; Obesity, unspecified; Body Mass Index 26.0-26.9, adult; Nontraumatic hematoma of soft tissue; Anticoagulants causing adverse effects in therapeutic use; Abnormal coagulation profile; Phlebitis and thrombophlebitis of superficial veins of upper extremities; Accidents occurring in residential institution;"
+      },
+      "abstract": "\"Acute venous embolism and thrombosis of deep vessels of distal lower extremity [segment 9];\"\n\"Neuropathic pain: Gabapentin 100 mg PO QHS [segment 8];\"\n\"Residual numbness in her lateral calf [segment 4];\"",
+      "audit_result": "Compliance",
+      "audit_detail": "The medical records include an explicit diagnosis of \"Neuropathic pain\" and a prescription of \"Gabapentin 100 mg PO QHS [segment 8].\" The presence of \"Residual numbness in her lateral calf\" also supports the possibility of underlying nerve damage [segment 4], which is a key component in the criteria for neuropathic pain.\n\nIn summary, based on the EMR Abstract information,we can conclude that the patient is a Neuropathic pain patient [segment 8]."
+    },
+    "Post-herpetic neuralgia": {
+      "restriction": "Post-herpetic neuralgia",
+      "restriction_info": {
+        "criteria": "1. Explicit Diagnosis: There is a clear diagnosis of \"Post-herpetic neuralgia\" documented in the medical records.\n2. Clinical Presentation & History: The patient has a history of Herpes Zoster (shingles), and continues to experience persistent or recurrent localized neuralgia after the rash has healed, with the pain duration lasting ≥3 months.\n\nDecision Rule: If either of the above conditions is met, the patient is considered to have Post-herpetic neuralgia (PHN).",
+        "keywords": [
+          "Postherpetic neuralgia",
+          "Post-herpetic neuralgia",
+          "PHN",
+          "Herpes zoster",
+          "Shingles",
+          "Zoster",
+          "B02.22",
+          "053.13",
+          "Neuralgia",
+          "Neuropathic pain",
+          "Burning pain",
+          "Lancinating",
+          "3 months",
+          "90 days",
+          "Chronic",
+          "Persistent",
+          "Post-rash"
+        ],
+        "restriction_name": "Post-herpetic neuralgia"
+      },
+      "evidence": {
+        "segment 1": "Patient will follow-up in ___ clinic for anticoagulation management and should continue on warfarin for at least 3 months.",
+        "segment 2": "neuropathic pain:Gabapentin 100 mg PO QHS",
+        "segment 3": "Secondary:Upper GI bleedL arm hematomaSuperficial thrombophlebitis, L antecubital fossaChronic kidney disease (Stage IV)Peripheral vascular diseaseDiabetes mellitus type IICoronary artery disease",
+        "segment 4": "Diagnosis: Acute venous embolism and thrombosis of deep vessels of distal lower extremity; Unspecified gastritis and gastroduodenitis, with hemorrhage; Chronic kidney disease, Stage IV (severe); Diabetes with renal manifestations, type II or unspecified type, not stated as uncontrolled; Acute kidney failure, unspecified; Polyneuropathy in diabetes; Chronic diastolic heart failure; Congestive heart failure, unspecified; Other secondary thrombocytopenia; Acute posthemorrhagic anemia; Duodenitis, with hemorrhage; Other vascular complications of medical care, not elsewhere classified; Personal history of tobacco use; Other and unspecified hyperlipidemia; Long-term (current) use of anticoagulants; Coronary atherosclerosis of native coronary artery; Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage I through stage IV, or unspecified; Long-term (current) use of antiplatelet/antithrombotic; Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits; Old myocardial infarction; Percutaneous transluminal coronary angioplasty status; Esophageal reflux; Anemia in chronic kidney disease; Long-term (current) use of insulin; Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled; [negative clinical findings] Nephritis and nephropathy, not specified as acute or chronic, in diseases classified elsewhere; Atherosclerosis of native arteries of the extremities with intermittent claudication; Obesity, unspecified; Body Mass Index 26.0-26.9, adult; Nontraumatic hematoma of soft tissue; Anticoagulants causing adverse effects in therapeutic use; Abnormal coagulation profile; Phlebitis and thrombophlebitis of superficial veins of upper extremities; Accidents occurring in residential institution;"
+      },
+      "abstract": "\"**Core Medical Information**\"\n\n- **Diagnosis**:  \n- \"Acute venous embolism and thrombosis of deep vessels of distal lower extremity\" [segment 4]\n- \"Unspecified gastritis and gastroduodenitis, with hemorrhage\" [segment 4]\n- \"Chronic kidney disease, Stage IV (severe)\" [segment 3, 4]\n- \"Diabetes with renal manifestations, type II or unspecified type, not stated as uncontrolled\" [segment 4]\n- \"Acute kidney failure, unspecified\" [segment 4]\n  - \"Polyneuropathy in diabetes\" [segment 4]\n- \"Chronic diastolic heart failure\" [segment 4]\n- \"Congestive heart failure, unspecified\" [segment 4]\n- \"Other secondary thrombocytopenia\" [segment 4]\n- \"Acute posthemorrhagic anemia\" [segment 4]\n- \"Duodenitis, with hemorrhage\" [segment 4]\n- \"Anemia in chronic kidney disease\" [segment 4]\n- \"Long-term (current) use of anticoagulants\" [segment 4]\n- \"Coronary atherosclerosis of native coronary artery\" [segment 4]\n- \"Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage I through stage IV, or unspecified\" [segment 4]\n  - \"Long-term (current) use of antiplatelet/antithrombotic\" [segment 4]\n- \"Old myocardial infarction\" [segment 4]\n- \"Percutaneous transluminal coronary angioplasty status\" [segment 4]\n- \"Esophageal reflux\" [segment 4]\n- \"Atherosclerosis of native arteries of the extremities with intermittent claudication\" [segment 4]\n- \"Obesity, unspecified\" [segment 4]\n- \"Body Mass Index 26.0-26.9, adult\" [segment 4]\n- \"Nontraumatic hematoma of soft tissue\" [segment 4]\n  - \"Anticoagulants causing adverse effects in therapeutic use\" [segment 4]\n- \"Abnormal coagulation profile\" [segment 4]\n- \"Phlebitis and thrombophlebitis of superficial veins of upper extremities\" [segment 4]\n  \n- **Medications**:\n- \"neuropathic pain: Gabapentin 100 mg PO QHS\" [segment 2]\n  \n- **Follow-up**: [segment 1]\n  - \"Patient will follow-up in ___ clinic for anticoagulation management and should continue on warfarin for at least 3 months [segment 1].\"\n  \n- **Symptoms & Conditions**:\n- \"Chronic kidney disease (Stage IV)\" [segment 3, 4]\n- \"Diabetes mellitus type II\" [segment 3, 4]\n- \"Coronary artery disease\" [segment 3]\n- \"L arm hematoma\" [segment 3]\n- \"Superficial thrombophlebitis, L antecubital fossa\" [segment 3]\n- \"Long-term (current) use of anticoagulants\" [segment 4]\n  - \"Long-term (current) use of antiplatelet/antithrombotic\" [segment 4]\n- \"Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits\" [segment 4]\n  - \"Accidents occurring in residential institution\" [segment 4]",
+      "audit_result": "Non-Compliance",
+      "audit_detail": "Based on the provided EMR Abstract, there is no explicit documentation of a diagnosis of \"Post-herpetic neuralgia .\" Additionally,the medical record does not mention a history of Herpes Zoster (shingles) or any symptoms of persistent or recurrent localized neuralgia after the healing of a shingles rash,with a pain duration of ≥3 months.\n\nIn summary, based on the EMR Abstract information, we can conclude that the patient is not a Post-herpetic neuralgia patient."
+    },
+    "Restless legs syndrome": {
+      "restriction": "Restless legs syndrome",
+      "restriction_info": {
+        "criteria": "1. Explicit Diagnosis: The medical record contains a definitive diagnosis of Restless Legs Syndrome or its synonyms.\n2. Core Symptom Profile: The clinical documentation aligns with the essential diagnostic criteria: an indescribable discomfort in the lower extremities occurring at rest, which is relieved by activity, worsens at night or in the evening, and is accompanied by a strong urge to move the legs.\n\nDecision Rule: A patient is considered to have Restless Legs Syndrome (RLS) if either of the above conditions is met.",
+        "keywords": [
+          "Restless legs syndrome",
+          "RLS",
+          "Willis-Ekbom disease",
+          "WED",
+          "Periodic limb movement disorder",
+          "PLMD",
+          "Urge to move",
+          "Strong desire to move",
+          "Lower extremities",
+          "Lower limbs",
+          "Resting discomfort",
+          "Relieved by movement",
+          "Relief with activity",
+          "Worsen at night",
+          "Nocturnal symptoms",
+          "Evening worsening",
+          "Creeping sensation",
+          "Crawling sensation",
+          "Tingling legs",
+          "Jittery legs",
+          "Burning sensation in legs",
+          "Paraesthesia",
+          "Dysesthesia",
+          "G25.81",
+          "333.94"
+        ],
+        "restriction_name": "Restless legs syndrome"
+      },
+      "evidence": {
+        "segment 1": "- peripheral arterial disease- claudication, followed by vascular, managed conservatively",
+        "segment 2": "[negative clinical findings] Neuro: CNII-XII intact, ___ strength upper/lower extremities, grossly normal sensation.",
+        "segment 3": "Non-tender indurated cord in left antecubital fossa.Neuro: alert and oriented x 3, CNII-XII intact, ___ RUE, ___ strength LUE, ___ hip flexor strength, ___ dorsi and plantar flexion of bilateral lower extremities (4+/5 on right lower extremity, 4- on LLE), fine touch sensation on extremities bilaterally",
+        "segment 4": "She was treated with a heparin drip and had many bleeding events during her stay: she developed an upper GIB, had an EGD, and was followed by GI during her admission.",
+        "segment 5": "___ y/o female with PMHx significant for CAD, HTN, HLD, T2DM, CKD stage IV, PVD (s/p in ___, left superficial femoral artery), presented with lower Left leg numbness and pain since yesterday evening, with ultrasound bilateral lower extremities showing bilateral posterior tibial veins DVT's.",
+        "segment 6": "[negative clinical findings] GI consulted and EGD showed gastritis and superficial erosions but no active bleeding.",
+        "segment 7": "# HFpEF: Home furosemide and Lisinopril were held on admission for ___ followed by GI bleed.",
+        "segment 8": "Diagnosis: Acute venous embolism and thrombosis of deep vessels of distal lower extremity; Unspecified gastritis and gastroduodenitis, with hemorrhage; Chronic kidney disease, Stage IV (severe); Diabetes with renal manifestations, type II or unspecified type, not stated as uncontrolled; Acute kidney failure, unspecified; Polyneuropathy in diabetes; Chronic diastolic heart failure; Congestive heart failure, unspecified; Other secondary thrombocytopenia; Acute posthemorrhagic anemia; Duodenitis, with hemorrhage; Other vascular complications of medical care, not elsewhere classified; Personal history of tobacco use; Other and unspecified hyperlipidemia; Long-term (current) use of anticoagulants; Coronary atherosclerosis of native coronary artery; Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage I through stage IV, or unspecified; Long-term (current) use of antiplatelet/antithrombotic; Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits; Old myocardial infarction; Percutaneous transluminal coronary angioplasty status; Esophageal reflux; Anemia in chronic kidney disease; Long-term (current) use of insulin; Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled; Nephritis and nephropathy, not specified as acute or chronic, in diseases classified elsewhere; Atherosclerosis of native arteries of the extremities with intermittent claudication; Obesity, unspecified; Body Mass Index 26.0-26.9, adult; Nontraumatic hematoma of soft tissue; Anticoagulants causing adverse effects in therapeutic use; Abnormal coagulation profile; Phlebitis and thrombophlebitis of superficial veins of upper extremities; Accidents occurring in residential institution;"
+      },
+      "abstract": "\"**Diagnosis:** Peripheral Arterial Disease (PVD) (s/p intervention, left superficial femoral artery), Atherosclerosis of native arteries of the extremities with intermittent claudication\" [segment 5, 8]\n\n\"**Core Symptom Profile:** Claudication, followed by vascular, managed conservatively [segment 1]. Non-tender indurated cord in left antecubital fossa [segment 3]. Alert and oriented, CNII-XII intact, strength in RUE, 4+ dorsi and plantar flexion of the right lower extremity, 4- on the left lower extremity (LLE) [segment 3]. Fine touch sensation on extremities bilaterally [segment 3].\"\n\n\"**Past Medications and Conditions:** History of Coronary Artery Disease (CAD), Hypertension (HTN), Hyperlipidemia (HLD), Type 2 Diabetes Mellitus (T2DM) with renal manifestations, Chronic Kidney Disease (CKD) stage IV, previous Myocardial Infarction, previous Transient Ischemic Attack (TIA), long-term use of anticoagulants, long-term use of antiplatelet/antithrombotic, obesity, and anemia in chronic kidney disease [segment 8] [segment 8].\"\n\n\"**Bleeding Events:** Developed an upper gastrointestinal bleeding (GIB) and was found to have gastritis and superficial erosions on EGD, with no active bleeding [segment 6]. Followed by GI during her admission [segment 4].\"",
+      "audit_result": "Non-Compliance",
+      "audit_detail": "Based on the provided EMR Abstract, the medical record explicitly states a diagnosis of Peripheral Arterial Disease (PVD) (s/p intervention, left superficial femoral artery) [segment 5], \"Atherosclerosis of native arteries of the extremities with intermittent claudication\" [segment 8]. This diagnosis does not include any reference to Restless Legs Syndrome (RLS) or its synonyms. Additionally, the core symptom profile mentions Claudication [segment 1], but this is a different condition related to pain in the legs during exercise due to poor blood flow, not the symptoms associated with RLS. The description of the patient's leg strength and fine touch sensation also do not align with the specific symptoms of RLS.\n\nIn summary, based on the EMR Abstract information, we can conclude that the patient is not a Restless legs syndrome patient."
+    }
+  },
+  "final_medicine_audit": {
+    "is_compliant": true,
+    "decision_label": "Compliant",
+    "logic_evaluated": "True or False or False"
+  }
+}

@@ -1,0 +1,15 @@
+[Task]
+Assume you are a doctor. Your task is to organize the following <Medical Record Information> into a medical summary.
+
+<Medical Record Information>
+{EMR}
+
+[Output Requirements]
+1. **Core Filtering**: Strictly remove information completely unrelated to the <Review Criteria>. Only retain core medical information (e.g., diagnoses, lab values, symptoms, past medications) from <Medical Record Information> that related the review criteria.
+2. **Extractive Reconstruction**: Consolidate repetitive information without altering its original meaning. Use clinical terminology directly from the <Medical Record Information> whenever possible. Fabrication, excessive inference, or vague summarizations are strictly prohibited.
+3. **Format Standard**: Ensure all content extracted from the original <Medical Record Information> is enclosed in **double quotation marks**, so the reviewer can quickly understand the logic and directly trace the “quoted” content back to the original text.
+
+<Review Criteria>
+{criteria}
+
+Please organize the above <Medical Record Information> into a medical summary as requested, and directly output the summary without offering any additional analysis or notes.

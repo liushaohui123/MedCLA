@@ -1,0 +1,11 @@
+[Task]
+To determine whether a patient has {restriction} based on the EMR Abstract, it is essential to consider several Review Criteria and Judgment Logic:
+{criteria}
+
+[Format Requirement]
+1. Based on the above reasoning logic and the medical record content below, determine whether the patient meets the criteria for being a {restriction} patient and explain the reasoning. Do not mention any information that is not present in the medical records in your response.
+2. When performing chain-of-thought (CoT) reasoning, as long as it involves specific information from the [Abstract], such as diagnoses, test values, or medical history, **you must** use double quotation marks to strictly quote the exact words or sentences from the summary without any synonym replacement or paraphrasing.
+3. **Important**: Conclude with: "In summary, based on the EMR Abstract information, we can conclude that the patient [is/is not] a {restriction} patient."
+
+[Abstract]
+{abstract}
